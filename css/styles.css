@@ -1,0 +1,385 @@
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr) auto;
+  grid-template-rows: 6.75rem auto;
+  min-height: 100vh;
+}
+
+.site-header {
+  display: contents;
+}
+
+.sidebar {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-right: 1px solid #f0f0f0;
+  padding-top: 2rem;
+}
+
+.tool-button {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.9rem;
+  background: transparent;
+}
+
+.tool-button svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.menu-button {
+  order: 2;
+  margin-top: 13.5rem;
+  background: #f3f3f3;
+}
+
+.main-nav {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  gap: 2.75rem;
+  padding-left: 4rem;
+}
+
+.main-nav a {
+  position: relative;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.main-nav .active {
+  color: var(--green);
+}
+
+.main-nav .active::before {
+  position: absolute;
+  top: -0.75rem;
+  left: 50%;
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 50%;
+  background: var(--green);
+  content: "";
+  transform: translateX(-50%);
+}
+
+.account-actions {
+  grid-column: 3;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-right: 3rem;
+}
+
+.account-actions a {
+  display: grid;
+  place-items: center;
+  min-width: 6.9rem;
+  height: 2.9rem;
+  border-radius: 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.login-button {
+  background: var(--login-background);
+  color: #fff;
+}
+
+.signup-button {
+  background: var(--signup-background);
+  color: var(--signup-text);
+}
+
+.products {
+  grid-column: 2 / 4;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 2fr);
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 100rem;
+  margin: 0 auto;
+  padding: 0 3rem 3.75rem;
+}
+
+.featured-card {
+  min-width: 0;
+  min-height: 45.7rem;
+  padding: 1.9rem 2rem 2rem;
+  border: 1px solid var(--featured-border);
+  border-radius: 2rem;
+}
+
+.featured-top,
+.card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.3rem;
+  padding-top: 0.55rem;
+}
+
+.carousel-dots span {
+  width: 0.36rem;
+  height: 0.36rem;
+  border-radius: 50%;
+  background: var(--dot-inactive);
+}
+
+.carousel-dots span:first-child {
+  width: 0.46rem;
+  height: 0.46rem;
+  background: var(--dot-active);
+}
+
+.calorie-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 3.6rem;
+  height: 3.6rem;
+  border: 1px solid var(--featured-border);
+  border-radius: 50%;
+  font-family: var(--font-ui);
+  font-size: 0.69rem;
+  line-height: 1.15;
+}
+
+.calorie-badge strong {
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
+
+.calorie-badge span {
+  color: var(--muted);
+}
+
+.featured-image {
+  display: block;
+  width: min(100%, 22rem);
+  height: 17.5rem;
+  margin: 0 auto 0.15rem;
+  object-fit: contain;
+}
+
+.featured-card h1 {
+  font-size: 2.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.nutrition-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.nutrition-list li {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--featured-border);
+  border-radius: 0.65rem;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.featured-description {
+  margin-top: 1.15rem;
+  color: var(--description);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.featured-actions,
+.card-actions {
+  display: flex;
+  align-items: center;
+}
+
+.featured-actions {
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 7.5rem;
+  height: 3rem;
+  padding: 0 0.45rem;
+  border-radius: 0.85rem;
+  background: var(--featured-quantity-background);
+  font-family: var(--font-ui);
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.quantity button {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  background: transparent;
+  color: var(--cart-green);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.quantity button:first-child {
+  color: var(--muted);
+}
+
+.price {
+  margin-left: auto;
+  font-family: var(--font-ui);
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+
+.add-to-cart,
+.cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cart-background);
+  color: var(--cart-green);
+}
+
+.add-to-cart {
+  gap: 0.7rem;
+  min-width: 10.7rem;
+  height: 3rem;
+  padding: 0 1rem;
+  border-radius: 0.9rem;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.add-to-cart svg,
+.cart-button svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.add-to-cart span {
+  padding-left: 0.75rem;
+  border-left: 1px solid #b8d5c0;
+}
+
+.more-heading {
+  display: none;
+}
+
+.burger-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.burger-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 22.2rem;
+  padding: 1.2rem 1.25rem;
+  border-radius: 1.75rem;
+  background: var(--small-card-background);
+}
+
+.burger-card .calorie-badge {
+  width: 2.8rem;
+  height: 2.8rem;
+  border: 0;
+  background: #fff;
+  font-size: 0.6rem;
+}
+
+.burger-card .calorie-badge strong {
+  font-size: 0.75rem;
+}
+
+.burger-image {
+  display: block;
+  width: 10rem;
+  height: 8.2rem;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.card-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  text-align: center;
+}
+
+.card-details h3 {
+  font-size: 1.38rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.card-details p {
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.card-actions {
+  gap: 0.55rem;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.card-actions .quantity {
+  width: 5.4rem;
+  height: 2.6rem;
+  padding: 0 0.2rem;
+  border-radius: 0.7rem;
+  background: var(--small-quantity-background);
+  font-size: 0.88rem;
+}
+
+.card-actions .quantity button {
+  width: 1.6rem;
+  font-size: 1rem;
+}
+
+.card-actions .price {
+  font-size: 1.38rem;
+}
+
+.cart-button {
+  flex: 0 0 2.7rem;
+  height: 2.7rem;
+  border-radius: 0.8rem;
+}
