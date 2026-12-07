@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Burger</title>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none" aria-hidden="true">
+      <symbol id="search-icon" viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="2" />
+        <path d="m15.5 15.5 4.5 4.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" />
+      </symbol>
+      <symbol id="menu-icon" viewBox="0 0 24 24">
+        <circle cx="8" cy="8" r="1.7" fill="currentColor" />
+        <circle cx="16" cy="8" r="1.7" fill="currentColor" />
+        <circle cx="8" cy="16" r="1.7" fill="currentColor" />
+        <circle cx="16" cy="16" r="1.7" fill="currentColor" />
+      </symbol>
+      <symbol id="cart-icon" viewBox="0 0 24 24">
+        <path d="M3 4h2l2.2 11.2h11.3l2-8.3H6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" />
+        <circle cx="9" cy="19.2" r="1.3" fill="currentColor" />
+        <circle cx="17.5" cy="19.2" r="1.3" fill="currentColor" />
+      </symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Tools">
+        <button class="tool-button search-button" type="button" aria-label="Search">
+          <svg aria-hidden="true"><use href="#search-icon" /></svg>
+        </button>
+        <button class="tool-button menu-button" type="button" aria-label="Menu">
+          <svg aria-hidden="true"><use href="#menu-icon" /></svg>
+        </button>
+      </aside>
+
+      <header class="site-header">
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a class="active" href="#products" aria-current="page">Products</a>
+          <a href="#recipes">Recipes</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="account-actions">
+          <a class="login-button" href="#login">Log in</a>
+          <a class="signup-button" href="#signup">Sign up</a>
+        </div>
+      </header>
+
+      <main class="products" id="products">
+        <article class="featured-card">
+          <div class="featured-top">
+            <div class="carousel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="calorie-badge"><strong>472</strong><span>kcal</span></div>
+          </div>
+          <img class="featured-image" src="assets/classic.svg" alt="Classic Burger" />
+          <h1>Classic Burger</h1>
+          <ul class="nutrition-list" aria-label="Nutrition">
+            <li>Fat – <strong>26 g</strong></li>
+            <li>Saturates – <strong>10 g</strong></li>
+            <li>Sugars – <strong>18 g</strong></li>
+            <li>Salt – <strong>1 g</strong></li>
+          </ul>
+          <p class="featured-description">The classic burger is an all-time BBQ favourite. Juicy beef patties with crispy bacon, cheddar, onion, tomato and fresh lettuce, all tucked into a toasted sesame bun.</p>
+          <div class="featured-actions">
+            <div class="quantity" aria-label="Quantity">
+              <button type="button" aria-label="Decrease quantity">−</button>
+              <span>0</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+            </div>
+            <strong class="price">$16</strong>
+            <button class="add-to-cart" type="button"><svg aria-hidden="true"><use href="#cart-icon" /></svg><span>Add to Cart</span></button>
+          </div>
+        </article>
+
+        <h2 class="more-heading">More burgers</h2>
+        <section class="burger-list" aria-label="More burgers">
+          <article class="burger-card">
+            <div class="card-top">
+              <div class="carousel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="calorie-badge"><strong>326</strong><span>kcal</span></div>
+            </div>
+            <img class="burger-image" src="assets/double.svg" alt="Double Burger" />
+            <div class="card-details">
+              <h3>Double Burger</h3>
+              <p>Two beef patties, double cheddar, tomato and crisp lettuce.</p>
+              <div class="card-actions">
+                <div class="quantity" aria-label="Quantity"><button type="button" aria-label="Decrease quantity">−</button><span>0</span><button type="button" aria-label="Increase quantity">+</button></div>
+                <strong class="price">$18</strong>
+                <button class="cart-button" type="button" aria-label="Add Double Burger to cart"><svg aria-hidden="true"><use href="#cart-icon" /></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="burger-card">
+            <div class="card-top">
+              <div class="carousel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="calorie-badge"><strong>218</strong><span>kcal</span></div>
+            </div>
+            <img class="burger-image" src="assets/green.svg" alt="Green Burger" />
+            <div class="card-details">
+              <h3>Green Burger</h3>
+              <p>Spinach bun, crispy chicken, fresh herbs and lemon mayo.</p>
+              <div class="card-actions">
+                <div class="quantity" aria-label="Quantity"><button type="button" aria-label="Decrease quantity">−</button><span>0</span><button type="button" aria-label="Increase quantity">+</button></div>
+                <strong class="price">$20</strong>
+                <button class="cart-button" type="button" aria-label="Add Green Burger to cart"><svg aria-hidden="true"><use href="#cart-icon" /></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="burger-card">
+            <div class="card-top">
+              <div class="carousel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="calorie-badge"><strong>280</strong><span>kcal</span></div>
+            </div>
+            <img class="burger-image" src="assets/chili.svg" alt="Taj Chili Burger" />
+            <div class="card-details">
+              <h3>Taj Chili Burger</h3>
+              <p>Beetroot bun, spicy beef, pickled onion and mango chili sauce.</p>
+              <div class="card-actions">
+                <div class="quantity" aria-label="Quantity"><button type="button" aria-label="Decrease quantity">−</button><span>0</span><button type="button" aria-label="Increase quantity">+</button></div>
+                <strong class="price">$22</strong>
+                <button class="cart-button" type="button" aria-label="Add Taj Chili Burger to cart"><svg aria-hidden="true"><use href="#cart-icon" /></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="burger-card">
+            <div class="card-top">
+              <div class="carousel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="calorie-badge"><strong>312</strong><span>kcal</span></div>
+            </div>
+            <img class="burger-image" src="assets/healthy.svg" alt="Healthy Burger" />
+            <div class="card-details">
+              <h3>Healthy Burger</h3>
+              <p>Grilled chicken, avocado sauce, tomato and baby spinach.</p>
+              <div class="card-actions">
+                <div class="quantity" aria-label="Quantity"><button type="button" aria-label="Decrease quantity">−</button><span>0</span><button type="button" aria-label="Increase quantity">+</button></div>
+                <strong class="price">$14</strong>
+                <button class="cart-button" type="button" aria-label="Add Healthy Burger to cart"><svg aria-hidden="true"><use href="#cart-icon" /></svg></button>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
