@@ -346,6 +346,11 @@ button {
   line-height: 1.25;
 }
 
+.mobile-kcal,
+.mobile-copy {
+  display: none;
+}
+
 .card-details p {
   margin-top: 0.7rem;
   color: var(--muted);
